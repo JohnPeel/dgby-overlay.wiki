@@ -8,7 +8,7 @@
 
 ### 2. Adding dgby-overlay to Layman ##
   You simply need to download the overlays.xml file to /etc/layman/overlays.  
-  ```sudo wget -o /etc/layman/overlays/dgby-overlay.xml https://github.com/JohnPeel/dgby-overlay/raw/master/overlays.xml```  
+  ```sudo wget -O /etc/layman/overlays/dgby-overlay.xml https://github.com/JohnPeel/dgby-overlay/raw/master/overlays.xml```  
   
 ### 3. Enabling the overlay ##
   ```sudo layman -a dgby-overlay```  
