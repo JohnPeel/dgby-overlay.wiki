@@ -1,7 +1,9 @@
 
 If you haven't installed layman:
-```emerge -va layman
-echo "source /var/lib/layman/make.conf" >> /etc/portage/make.conf```
+```
+emerge -va layman
+echo "source /var/lib/layman/make.conf" >> /etc/portage/make.conf
+```
 
 Adding dgby-overlay to Layman
 ```
